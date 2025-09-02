@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Lumalia Restaurante</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #111;
+            color: #fff;
+        }
+        header {
+            background: linear-gradient(90deg, #ff6600, #ffcc00);
+            color: #111;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            font-weight: bold;
+        }
+        nav {
+            background: #222;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff6600;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        section h2 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #ffcc00;
+            margin-bottom: 20px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .menu-item {
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .menu-item img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .menu-item h3 {
+            margin: 10px 0 5px;
+            color: #ff6600;
+        }
+        .menu-item p {
+            margin: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+        }
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #fff;
+        }
+        .btn-whatsapp {
+            background: #25D366;
+        }
+        .btn-facebook {
+            background: #3b5998;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍕 Lumalia Restaurante 🍷</h1>
+        <p>Sabores únicos en cada bocado</p>
+    </header>
+
+    <nav>
+        <a href="#pizzas">Pizzas</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="#comidas">Comidas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="pizzas">
+        <h2>🍕 Pizzas</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/400x300/?pizza" alt="Pizza">
+                <h3>Cochinito</h3>
+                <p>Carne de cochinito, cebolla morada, queso, salsa de pizza</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/400x300/?vegetarian-pizza" alt="Pizza Vegetariana">
+                <h3>Vegetariana</h3>
+                <p>Pimientos, cebolla, champiñones, aceitunas negras, queso</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/400x300/?hawaiian-pizza" alt="Pizza Hawaiana">
+                <h3>Hawaiana</h3>
+                <p>Jamón, piña y queso</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/400x300/?pepperoni-pizza" alt="Pizza Peperoni">
+                <h3>Peperoni</h3>
+                <p>Peperoni, queso, salsa de pizza</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/400x300/?mexican-pizza" alt="Pizza Mexicana">
+                <h3>Mexicana</h3>
+                <p>Chorizo, jalapeño, cebolla y queso</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://source.unsplash.com/400x300/?cheese-pizza" alt="Pizza Lumalia">
+                <h3>Lumalia</h3>
+                <p>Champiñón, queso americano y jamón</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="bebidas">
+        <h2>🥤 Bebidas</h2>
+        <div class="menu-grid">
+            <div class="menu-item"><h3>Refrescos</h3><p>$30</p></div>
+            <div class="menu-item"><h3>Cerveza</h3><p>$40</p></div>
+            <div class="menu-item"><h3>Copa de vino</h3><p>$60</p></div>
+            <div class="menu-item"><h3>Café</h3><p>$25</p></div>
+            <div class="menu-item"><h3>Agua</h3><p>$25</p></div>
+            <div class="menu-item"><h3>Limonada</h3><p>$25 / $35</p></div>
+            <div class="menu-item"><h3>Latte macchiato</h3><p>$25</p></div>
+            <div class="menu-item"><h3>Café macchiato</h3><p>$35</p></div>
+            <div class="menu-item"><h3>Licuados</h3><p>$80</p></div>
+        </div>
+    </section>
+
+    <section id="comidas">
+        <h2>🍽️ Comidas</h2>
+        <div class="menu-grid">
+            <div class="menu-item"><h3>Desayunos</h3><p>Chilaquiles, huevos al gusto y más</p></div>
+            <div class="menu-item"><h3>Comidas</h3><p>Platos variados y caseros</p></div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>📲 Contacto</h2>
+        <p style="text-align:center;">Haz tu pedido directo por WhatsApp o visítanos en Facebook</p>
+        <div style="text-align:center;">
+            <a class="btn btn-whatsapp" href="https://wa.me/5219191326007" target="_blank">WhatsApp</a>
+            <a class="btn btn-facebook" href="https://www.facebook.com/share/174kQb6bMW/?mibextid=wwXIfr" target="_blank">Facebook</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Lumalia Restaurante - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
